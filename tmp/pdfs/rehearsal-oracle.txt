@@ -1,0 +1,17 @@
+
+Session altered.
+
+
+ORDER_CODE		      STATUS	    ITEM_ROWS TOTAL_QUANTITY ORDER_TOTAL
+----------------------------- ------------ ---------- -------------- -----------
+OL-01M7WQK124YHXRT6QMZ4C6DYQE CONFIRMED 	    2		   3	  338000
+
+
+TABLE_NAME	    ROW_COUNT
+------------------ ----------
+PRODUCT_CATEGORIES	    5
+PRODUCTS		    7
+CUSTOMERS		    6
+ORDERS			    7
+ORDER_ITEMS		   10
+

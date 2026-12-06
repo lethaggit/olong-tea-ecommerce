@@ -1,0 +1,36 @@
+Captured 2026-11-20T21:41:03.7847425+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+OWNER          TABLE_NAME               TABLESPACE_NAME
+-------------- ------------------------ ----------------------
+OLONG_APP      CUSTOMERS                OLONG_DATA
+OLONG_COPY     CUSTOMERS                OLONG_COPY_DATA
+OLONG_APP      ORDERS                   OLONG_DATA
+OLONG_COPY     ORDERS                   OLONG_COPY_DATA
+OLONG_APP      ORDER_ITEMS              OLONG_DATA
+OLONG_COPY     ORDER_ITEMS              OLONG_COPY_DATA
+OLONG_APP      PRODUCTS                 OLONG_DATA
+OLONG_COPY     PRODUCTS                 OLONG_COPY_DATA
+OLONG_APP      PRODUCT_CATEGORIES       OLONG_DATA
+OLONG_COPY     PRODUCT_CATEGORIES       OLONG_COPY_DATA
+
+10 rows selected.
+
+PRODUCT_CATEGORIES: source=5, imported=5, differences=0
+PRODUCTS: source=7, imported=7, differences=0
+CUSTOMERS: source=5, imported=5, differences=0
+ORDERS: source=6, imported=6, differences=0
+ORDER_ITEMS: source=8, imported=8, differences=0
+PASS: schema data, objects and constraints verified.
+
+PL/SQL procedure successfully completed.
+
+
+User altered.
+

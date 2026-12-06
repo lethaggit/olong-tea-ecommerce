@@ -1,0 +1,20 @@
+Captured 2026-11-20T21:37:19.8541023+07:00 from container olong-oracle-lab
+
+
+Pluggable database altered.
+
+
+Pluggable database altered.
+
+
+NAME
+--------------------------------------------------------------------------------
+OPEN_MODE  RES
+---------- ---
+PDB$SEED
+READ ONLY  YES
+
+FREEPDB1
+READ WRITE NO
+
+

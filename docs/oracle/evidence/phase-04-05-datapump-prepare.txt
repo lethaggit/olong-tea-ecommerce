@@ -1,0 +1,26 @@
+Captured 2026-11-20T21:37:57.0721591+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Tablespace created.
+
+
+User created.
+
+
+User created.
+
+
+Grant succeeded.
+
+
+Directory created.
+
+
+Grant succeeded.
+

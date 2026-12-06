@@ -1,0 +1,111 @@
+Captured 2026-11-20T21:37:09.8029793+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+INSTANCE_NAME    STATUS       LOGINS
+---------------- ------------ ----------
+FREE             OPEN         ALLOWED
+
+
+NAME               OPEN_MODE            LOG_MODE
+------------------ -------------------- ------------
+FREE               READ WRITE           ARCHIVELOG
+
+Database closed.
+Database dismounted.
+ORACLE instance shut down.
+ORACLE instance started.
+
+Total System Global Area 1603398928 bytes
+Fixed Size                  5033232 bytes
+Variable Size             419430400 bytes
+Database Buffers         1174405120 bytes
+Redo Buffers                4530176 bytes
+
+INSTANCE_NAME    STATUS
+---------------- ------------------------------------
+FREE             STARTED
+
+
+Database altered.
+
+
+NAME               OPEN_MODE
+------------------ --------------------
+FREE               MOUNTED
+
+
+Database altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+NAME               OPEN_MODE
+------------------ --------------------
+FREE               READ ONLY
+
+
+Session altered.
+
+
+NAME               OPEN_MODE
+------------------ ----------
+FREEPDB1           READ ONLY
+
+
+PRODUCTS_READ_IN_READ_ONLY
+--------------------------
+                         7
+
+EXPECTED ORA-16000: write blocked in READ ONLY mode.
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+Database closed.
+Database dismounted.
+ORACLE instance shut down.
+ORACLE instance started.
+
+Total System Global Area 1603398928 bytes
+Fixed Size                  5033232 bytes
+Variable Size             419430400 bytes
+Database Buffers         1174405120 bytes
+Redo Buffers                4530176 bytes
+Database mounted.
+Database opened.
+
+INSTANCE_NAME    STATUS       LOGINS
+---------------- ------------ ----------
+FREE             OPEN         RESTRICTED
+
+
+System altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+Pluggable database altered.
+
+
+INSTANCE_NAME    STATUS       LOGINS
+---------------- ------------ ----------
+FREE             OPEN         ALLOWED
+
+
+NAME               OPEN_MODE
+------------------ --------------------
+FREE               READ WRITE
+
+
+NAME               OPEN_MODE  RES
+------------------ ---------- ---
+PDB$SEED           READ ONLY  YES
+FREEPDB1           READ WRITE NO
+

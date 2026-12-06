@@ -1,0 +1,3 @@
+RESTORE DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf';
+RECOVER DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf';
+EXIT;

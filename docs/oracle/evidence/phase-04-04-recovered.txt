@@ -1,0 +1,32 @@
+Captured 2026-11-20T21:37:56.3857601+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Database altered.
+
+
+        ID NOTE
+---------- ----------------------------------------------------------------------------
+         1 Row committed BEFORE RMAN backup
+         2 Row committed AFTER RMAN backup; requires redo recovery
+
+
+   FILE_ID STATUS    ONLINE_
+---------- --------- -------
+        18 AVAILABLE ONLINE
+
+PASS: both rows recovered, including the committed row after backup.
+
+PL/SQL procedure successfully completed.
+
+
+Table dropped.
+
+
+Tablespace dropped.
+

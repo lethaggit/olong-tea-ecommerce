@@ -1,0 +1,6 @@
+{
+  "docker": "Ngày 21/11/2026: olong-oracle và olong-oracle-lab đều chạy, trạng thái healthy.",
+  "tests": "Ngày 21/11/2026: 13 tests passed, 58 assertions; thời gian 81,17 giây trên Oracle.",
+  "http": "Ngày 21/11/2026: GET http://127.0.0.1:8092/ trả HTTP 200, có nội dung Olong.",
+  "order": "Đối chiếu lại ngày 21/11/2026: CONFIRMED, 2 dòng, 3 sản phẩm, 338.000 đồng. Hiện có 5 danh mục, 7 sản phẩm, 6 khách, 7 đơn và 10 dòng hàng."
+}

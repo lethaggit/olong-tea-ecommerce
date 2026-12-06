@@ -1,0 +1,48 @@
+Captured 2026-11-20T21:37:14.0443722+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Role created.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+User created.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+User altered.
+
+
+USERNAME             ACCOUNT_STATUS
+-------------------- --------------------------------
+OLONG_VIEWER         LOCKED
+
+
+User altered.
+
+
+GRANTEE              GRANTED_ROLE             DEF
+-------------------- ------------------------ ---
+OLONG_VIEWER         OLONG_READ_ROLE          YES
+
+
+ROLE                     OWNER          TABLE_NAME               PRIVILEGE
+------------------------ -------------- ------------------------ ----------------------------------------
+OLONG_READ_ROLE          OLONG_APP      PRODUCT_CATEGORIES       SELECT
+OLONG_READ_ROLE          OLONG_APP      PRODUCTS                 SELECT
+

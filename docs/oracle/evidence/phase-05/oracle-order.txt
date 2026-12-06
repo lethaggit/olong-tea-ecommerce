@@ -1,0 +1,35 @@
+
+SCHEMA_USER    PDB
+-------------- --------------
+OLONG_APP      FREEPDB1
+
+=== Order header committed by Laravel ===
+
+        ID ORDER_CODE                     RECIPIENT_NAME               RECIPIENT_PHON STATUS       ORDERED_VN
+---------- ------------------------------ ---------------------------- -------------- ------------ -------------------
+      1008 OL-01M7WQK124YHXRT6QMZ4C6DYQE  Khách demo giai đoạn 5       0980000024     CONFIRMED    20/11/2026 22:01:01
+
+=== Order items and prices saved at checkout ===
+
+PRODUCT_NAME                     QUANTITY UNIT_PRICE LINE_TOTAL
+------------------------------ ---------- ---------- ----------
+Trà Olong rang 100 g                    2     120000     240000
+Trà Olong hoa lài 60 g                  1      98000      98000
+
+=== Number of rows, quantity and order total ===
+
+ ITEM_ROWS TOTAL_QUANTITY ORDER_TOTAL
+---------- -------------- -----------
+         2              3      338000
+
+=== Current inventory after the order ===
+
+SKU              STOCK_QUANTITY
+---------------- --------------
+OL-RANG-100                  23
+OL-LAI-060                   19
+
+PASS: one committed order header and its items are present in Oracle.
+
+PL/SQL procedure successfully completed.
+

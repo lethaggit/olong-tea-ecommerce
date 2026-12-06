@@ -1,0 +1,23 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                                                            0.01s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the admin home redirects guests to login                                                                     0.23s  
+
+   PASS  Tests\Feature\TeaCheckoutTest
+  ✓ catalog and detail only show active products                                                                 0.23s  
+  ✓ insufficient stock rolls back header items customer and previous stock                                       0.13s  
+  ✓ a price change requires a new confirmation                                                                   0.12s  
+  ✓ retrying an order deducts stock once and keeps its original price                                            0.12s  
+  ✓ cancelling a pending order restores stock once                                                               0.14s  
+  ✓ completing an order records the completion time                                                              0.12s  
+  ✓ checkout uses the server quote and does not create duplicate orders                                          0.11s  
+  ✓ guests cannot access product or order administration                                                         0.08s  
+  ✓ admin deleting a product in an order preserves order history                                                 0.17s  
+  ✓ admin stock update detects a concurrent purchase                                                             0.35s  
+  ✓ admin can create edit and delete an unused product                                                           0.24s  
+
+  Tests:    13 passed (58 assertions)
+  Duration: 2.33s
+

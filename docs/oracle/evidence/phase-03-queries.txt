@@ -1,0 +1,138 @@
+Captured 2026-11-20T21:33:23.4377190+07:00 from container olong-oracle
+
+
+SCHEMA_USER
+--------------------------------------------------------------------------------
+PDB
+--------------------------------------------------------------------------------
+OLONG_APP
+FREEPDB1
+
+
+=== Q01. Danh sách trà đang mở bán và còn hàng (WHERE, ORDER BY) ===
+
+SKU              NAME                                  PRICE STOCK_QUANTITY
+---------------- -------------------------------- ---------- --------------
+OL-LAI-060       Trà Olong hoa lài 60 g                98000             20
+OL-XANH-100      Trà Olong xanh 100 g                 115000             35
+OL-RANG-100      Trà Olong rang 100 g                 120000             25
+OL-DAM-080       Trà Olong đậm 80 g                   145000             15
+OL-QUA-200       Hộp quà Olong 200 g                  280000              8
+
+=== Q02. Lọc trà thuộc danh mục Olong rang (JOIN) ===
+
+SKU              NAME                             CATEGORY_NAME                 PRICE STOCK_QUANTITY
+---------------- -------------------------------- ------------------------ ---------- --------------
+OL-RANG-100      Trà Olong rang 100 g             Olong rang                   120000             25
+OL-RANG-050      Trà Olong rang 50 g              Olong rang                    69000              0
+
+=== Q03. Tìm trà đang bán có giá từ 100.000 đến 150.000 (BETWEEN) ===
+
+SKU              NAME                                  PRICE
+---------------- -------------------------------- ----------
+OL-XANH-100      Trà Olong xanh 100 g                 115000
+OL-RANG-100      Trà Olong rang 100 g                 120000
+OL-DAM-080       Trà Olong đậm 80 g                   145000
+
+=== Q04. Chi tiết đơn OL-DEMO-001, giữ giá tại lúc đặt (JOIN) ===
+
+ORDER_CODE       PRODUCT_NAME                       QUANTITY UNIT_PRICE LINE_TOTAL
+---------------- -------------------------------- ---------- ---------- ----------
+OL-DEMO-001      Trà Olong rang 100 g                      2     110000     220000
+OL-DEMO-001      Trà Olong hoa lài 60 g                    1      98000      98000
+
+=== Q05. Tổng tiền từng đơn (SUM, GROUP BY) ===
+
+ORDER_CODE       STATUS       ORDER_TOTAL
+---------------- ------------ -----------
+OL-DEMO-001      COMPLETED         318000
+OL-DEMO-002      COMPLETED         280000
+OL-DEMO-003      SHIPPING          375000
+OL-DEMO-004      CONFIRMED         280000
+OL-DEMO-005      PENDING           120000
+OL-DEMO-006      CANCELLED         125000
+
+6 rows selected.
+
+=== Q06. Đơn có tổng tiền lớn hơn trung bình đơn chưa hủy (CTE, truy vấn lồng) ===
+
+ORDER_CODE       ORDER_TOTAL
+---------------- -----------
+OL-DEMO-003           375000
+OL-DEMO-001           318000
+OL-DEMO-002           280000
+OL-DEMO-004           280000
+
+=== Q07. Khách từng có đơn hoàn tất (EXISTS) ===
+
+        ID FULL_NAME            PHONE
+---------- -------------------- ----------------------------------------
+         1 Nguyễn An            0900000001
+         2 Trần Bình            0900000002
+
+=== Q08. Sản phẩm chưa xuất hiện trong đơn chưa hủy (NOT EXISTS) ===
+
+SKU              NAME                              IS_ACTIVE
+---------------- -------------------------------- ----------
+OL-RANG-050      Trà Olong rang 50 g                       1
+OL-SEN-060       Trà Olong hương sen 60 g                  0
+
+=== Q09. Số lượng và thống kê giá theo danh mục (LEFT JOIN, COUNT, AVG, MIN, MAX) ===
+
+CATEGORY_NAME            PRODUCT_COUNT  AVG_PRICE  MIN_PRICE  MAX_PRICE
+------------------------ ------------- ---------- ---------- ----------
+Olong xanh                           1     115000     115000     115000
+Olong rang                           2      94500      69000     120000
+Olong đậm                            1     145000     145000     145000
+Olong ướp hương                      1      98000      98000      98000
+Bộ trà quà tặng                      1     280000     280000     280000
+
+=== Q10. Doanh thu theo tháng hoàn tất tại Việt Nam (SUM, COUNT, TO_CHAR) ===
+
+MONTH_VN   COMPLETED_ORDERS    REVENUE
+---------- ---------------- ----------
+2026-10                   1     318000
+2026-11                   1     280000
+
+=== Q11. Danh mục có ít nhất hai sản phẩm (GROUP BY, HAVING) ===
+
+CATEGORY_NAME            PRODUCT_COUNT
+------------------------ -------------
+Olong rang                           2
+Olong ướp hương                      2
+
+=== Q12. Ba sản phẩm bán nhiều nhất trong đơn hoàn tất (SUM, FETCH FIRST) ===
+
+SKU              NAME                             SOLD_QUANTITY    REVENUE
+---------------- -------------------------------- ------------- ----------
+OL-RANG-100      Trà Olong rang 100 g                         2     220000
+OL-LAI-060       Trà Olong hoa lài 60 g                       1      98000
+OL-QUA-200       Hộp quà Olong 200 g                          1     280000
+
+=== Q13. Trà đang mở bán có giá cao hơn giá trung bình đang mở bán (truy vấn lồng) ===
+
+SKU              NAME                                  PRICE
+---------------- -------------------------------- ----------
+OL-QUA-200       Hộp quà Olong 200 g                  280000
+OL-DAM-080       Trà Olong đậm 80 g                   145000
+
+=== Q14. Số đơn ở từng trạng thái và tổng tiền tương ứng (COUNT, SUM) ===
+
+STATUS       ORDER_COUNT TOTAL_VALUE
+------------ ----------- -----------
+CANCELLED              1      125000
+COMPLETED              2      598000
+CONFIRMED              1      280000
+PENDING                1      120000
+SHIPPING               1      375000
+
+=== Q15. Tổng chi tiêu và xếp hạng khách theo đơn hoàn tất (LEFT JOIN, DENSE_RANK) ===
+
+FULL_NAME            TOTAL_SPENT SPENDING_RANK
+-------------------- ----------- -------------
+Nguyễn An                 318000             1
+Trần Bình                 280000             2
+Lê Chi                         0             3
+Phạm Dũng                      0             3
+Vũ Hà                          0             3
+

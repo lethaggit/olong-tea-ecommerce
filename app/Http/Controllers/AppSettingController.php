@@ -179,16 +179,19 @@ class AppSettingController extends Controller
 
     public function openApp()
     {
-        $totalOrders = 0;
+        $totalOrders = Order::count();
 
         // Tính tổng doanh thu từ cột `total`
-        $totalRevenue = 0;
+        $totalRevenue = DB::table('order_items')
+            ->join('orders', 'orders.id', '=', 'order_items.order_id')
+            ->where('orders.status', 'COMPLETED')
+            ->sum(DB::raw('order_items.quantity * order_items.unit_price'));
 
-        $totalUsers = User::count();
+        $totalUsers = \App\Models\Customer::count();
         $todayRevenue = 0;
 
         // Lấy tổng số sản phẩm
-        $totalSuccessfulOrders = 0;
+        $totalSuccessfulOrders = Order::where('status', 'COMPLETED')->count();
 
         $days = 7; // 7 ngày gần nhất
 

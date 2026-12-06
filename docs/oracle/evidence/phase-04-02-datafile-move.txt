@@ -1,0 +1,4 @@
+Captured 2026-11-20T21:37:11.1172804+07:00 from container olong-oracle-lab
+
+mv --no-clobber /opt/oracle/oradata/olong_demo01.dbf /opt/oracle/oradata/olong-lab-moved/olong_demo01.dbf
+Operating system move completed successfully.

@@ -130,6 +130,15 @@
                         </li>
 
                         @role('admin')
+                        <li class="nav-item {{ request()->routeIs('admin.products.*') ? 'active' : '' }}">
+                            <a href="{{ route('admin.products.index') }}"><i class="fas fa-leaf"></i><p>Sản phẩm trà</p></a>
+                        </li>
+                        <li class="nav-item {{ request()->routeIs('admin.orders.*') ? 'active' : '' }}">
+                            <a href="{{ route('admin.orders.index') }}"><i class="fas fa-shopping-bag"></i><p>Đơn hàng</p></a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="{{ route('home') }}"><i class="fas fa-store"></i><p>Xem cửa hàng</p></a>
+                        </li>
                         {{-- Thông tin ứng dụng --}}
                         <li class="nav-item {{ request()->routeIs('admin.app-setting.*') ? 'active' : '' }}">
                             <a href="{{ route('admin.app-setting.index') }}">

@@ -1,0 +1,270 @@
+{
+  "pages": 44,
+  "attachments": 54,
+  "stats": [
+    {
+      "page": 1,
+      "chars": 798,
+      "first": "TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI\nKHOA CÔNG NGHỆ THÔNG TIN\nBÁO CÁO BÀI TẬP LỚN\nMÔN HỌC: CÔNG NGHỆ ORACLE\nĐỀ SỐ 24\nXÂY DỰNG CƠ SỞ D",
+      "bounds_issues": 0
+    },
+    {
+      "page": 2,
+      "chars": 2154,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nMỤC LỤC\n1. GIỚI THIỆU ĐỀ TÀI VÀ YÊU CẦU 3\n1.1. Bối cảnh và mục tiêu . . . . . . . . ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 3,
+      "chars": 1227,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n5.7. Tổng hợp minh chứng quản trị . . . . . . . . . . . . . . . . . . . . . . . . . ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 4,
+      "chars": 1462,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n1. GIỚI THIỆU ĐỀ TÀI VÀ YÊU CẦU\n1.1. Bối cảnh và mục tiêu\nĐề số 24 yêu cầu xây dựng ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 5,
+      "chars": 1480,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n1.3. Phạm vi chức năng\nTác nhân Chức năng thực hiện\nKhách mua trà Xem danh sách và c",
+      "bounds_issues": 0
+    },
+    {
+      "page": 6,
+      "chars": 1405,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n2. PHÂN TÍCH NGHIỆP VỤ VÀ THIẾT KẾ DỮ LIỆU\n2.1. Luồng xử lý nghiệp vụ\n1. Khách mở da",
+      "bounds_issues": 0
+    },
+    {
+      "page": 7,
+      "chars": 801,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n2.3. Các thực thể và quan hệ\nThực thể Vai trò\nPRODUCT_CATEGORIES Danh mục trà, tên v",
+      "bounds_issues": 0
+    },
+    {
+      "page": 8,
+      "chars": 161,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSơ đồ thực thể - liên kết (ERD)\nHình 1. ERD năm thực thể nghiệp vụ. PK: khóa chính; ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 9,
+      "chars": 621,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n2.4. Lược đồ quan hệ và từ điển dữ liệu\nTất cả cột bắt buộc NOT NULL, trừ những cột ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 10,
+      "chars": 918,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nPRODUCTS\nCột Kiểu Oracle Khóa và ý nghĩa\nid NUMBER(18,0) PK, mã nội bộ.\ncategory_id ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 11,
+      "chars": 1001,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nORDERS\nCột Kiểu Oracle Khóa và ý nghĩa\nid NUMBER(18,0) PK, mã nội bộ.\ncustomer_id NU",
+      "bounds_issues": 0
+    },
+    {
+      "page": 12,
+      "chars": 1122,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n2.5. Ràng buộc và bảo toàn lịch sử\nQuy tắc Nơi thực hiện\nKhóa chính, bốn khóa ngoại ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 13,
+      "chars": 1524,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n3. XÂY DỰNG CƠ SỞ DỮ LIỆU ORACLE\n3.1. Môi trường triển khai\nThành phần Cấu hình sử d",
+      "bounds_issues": 0
+    },
+    {
+      "page": 14,
+      "chars": 1433,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nĐoạn trên trình bày cấu hình chính; các giá trị trong dấu <...> là chỗ cần thay và k",
+      "bounds_issues": 0
+    },
+    {
+      "page": 15,
+      "chars": 1373,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nScript 02-seed-data.sql nạp dữ liệu theo thứ tự cha trước, con sau và commit khi hoà",
+      "bounds_issues": 0
+    },
+    {
+      "page": 16,
+      "chars": 1670,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n4. BỘ TRUY VẤN SQL VÀ KẾT QUẢ\n4.1. Cách chạy và nguyên tắc tính toán\nBộ truy vấn nằm",
+      "bounds_issues": 0
+    },
+    {
+      "page": 17,
+      "chars": 1400,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSELECT o.order_code, i.product_name, i.quantity, i.unit_price,\ni.quantity * i.unit_p",
+      "bounds_issues": 0
+    },
+    {
+      "page": 18,
+      "chars": 1348,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSELECT c.id, c.full_name, c.phone\nFROM customers c\nWHERE EXISTS (\nSELECT 1 FROM orde",
+      "bounds_issues": 0
+    },
+    {
+      "page": 19,
+      "chars": 1491,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nWITH completed_totals AS (\nSELECT o.id,\nTO_CHAR(FROM_TZ(o.completed_at, 'UTC') AT TI",
+      "bounds_issues": 0
+    },
+    {
+      "page": 20,
+      "chars": 1442,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nQ13. Trà đang mở bán có giá cao hơn giá trung bình đang mở bán (truy vấn lồng)\nSELEC",
+      "bounds_issues": 0
+    },
+    {
+      "page": 21,
+      "chars": 581,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nKết quả: Nguyễn An chi 318.000 đồng, hạng 1; Trần Bình chi 280.000 đồng, hạng 2.\nBa ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 22,
+      "chars": 1549,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n5. THỰC HÀNH QUẢN TRỊ ORACLE\n5.1. Môi trường lab và cách điều phối\nCác thao tác star",
+      "bounds_issues": 0
+    },
+    {
+      "page": 23,
+      "chars": 554,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nThao tác Kết quả đã ghi nhận\nThử UPDATE khi chỉ đọc Oracle từ chối với ORA-16000.\nST",
+      "bounds_issues": 0
+    },
+    {
+      "page": 24,
+      "chars": 1551,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n5.3. Quản lý tablespace và di chuyển datafile\nBài thực hành dùng OLONG_DEMO, tách kh",
+      "bounds_issues": 0
+    },
+    {
+      "page": 25,
+      "chars": 964,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 4. Đường dẫn mới của datafile và kết quả xóa tablespace trong lab.\n5.4. Quản tr",
+      "bounds_issues": 0
+    },
+    {
+      "page": 26,
+      "chars": 984,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nPhép kiểm tra Kết quả thực tế\nKết nối mới khi PDB restricted Bị chặn: ORA-01035.\nThu",
+      "bounds_issues": 0
+    },
+    {
+      "page": 27,
+      "chars": 1007,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n5. RESTORE DATAFILE lấy lại datafile từ backupset. RECOVER DATAFILE áp\ndụng redo để ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 28,
+      "chars": 1235,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n5.6. Export và import một schema\nData Pump thực hiện export schema OLONG_APP trong l",
+      "bounds_issues": 0
+    },
+    {
+      "page": 29,
+      "chars": 700,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 7. Trích kết quả so sánh schema sau import bằng Data Pump.\n5.7. Tổng hợp minh c",
+      "bounds_issues": 0
+    },
+    {
+      "page": 30,
+      "chars": 1155,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n6. ỨNG DỤNG WEBSITE LARAVEL KẾT NỐI ORACLE\n6.1. Kiến trúc và các thành phần\nTrình du",
+      "bounds_issues": 0
+    },
+    {
+      "page": 31,
+      "chars": 164,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 8. Trang cửa hàng Laravel đọc danh mục và sản phẩm từ Oracle.\nHình 9. Giỏ hàng ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 32,
+      "chars": 1890,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n6.3. Giao dịch đặt hàng và kiểm soát tồn\nOrderService::place đặt việc tìm/tạo khách,",
+      "bounds_issues": 0
+    },
+    {
+      "page": 33,
+      "chars": 513,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 10. Admin xem đơn 338.000 đồng và trạng thái đã xác nhận.\n6.5. Lượt đặt hàng th",
+      "bounds_issues": 0
+    },
+    {
+      "page": 34,
+      "chars": 1054,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 11. Biên nhận sau khi giao dịch Oracle thành công.\nScript 05-verify-web-order.s",
+      "bounds_issues": 0
+    },
+    {
+      "page": 35,
+      "chars": 1098,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nNhóm kiểm thử Điều kiện được xác nhận\nĐặt hàng Rollback toàn đơn khi dòng sau thiếu ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 36,
+      "chars": 1365,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n7. DIỄN TẬP VÀ HƯỚNG DẪN TRÌNH BÀY\n7.1. Chuẩn bị trên máy mang báo cáo\n1. Khởi động ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 37,
+      "chars": 874,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n7.3. Kịch bản trình bày đề xuất\nThời lượng dự Nội dung và thao tác\nkiến\n2 phút Giới ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 38,
+      "chars": 824,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n7.4. Các tình huống cần giải thích khi vấn đáp\nCâu hỏi Giải thích\nTại sao có ORDER_I",
+      "bounds_issues": 0
+    },
+    {
+      "page": 39,
+      "chars": 1073,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n8. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN\nĐề tài đã xây dựng mô hình gồm năm bảng nghiệp vụ, h",
+      "bounds_issues": 0
+    },
+    {
+      "page": 40,
+      "chars": 1447,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nTÀI LIỆU THAM KHẢO\n[1] Trường Đại học Giao thông vận tải, Khoa Công nghệ thông tin. ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 41,
+      "chars": 1605,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nPHỤ LỤC A. DDL NĂM BẢNG NGHIỆP VỤ\nMã DDL dưới đây trích từ 01-create-schema.sql. Chạ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 42,
+      "chars": 1524,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nCUSTOMERS\nCREATE TABLE customers (\nid NUMBER(18,0) GENERATED BY DEFAULT ON NULL AS I",
+      "bounds_issues": 0
+    },
+    {
+      "page": 43,
+      "chars": 984,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nORDER_ITEMS\nCREATE TABLE order_items (\nid NUMBER(18,0) GENERATED BY DEFAULT ON NULL ",
+      "bounds_issues": 0
+    },
+    {
+      "page": 44,
+      "chars": 1141,
+      "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nPHỤ LỤC B. DANH MỤC TỆP VÀ MINH CHỨNG\nPDF có nhúng các tệp SQL, RMAN, PowerShell, dị",
+      "bounds_issues": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Captured 2026-11-20T21:37:20.9484051+07:00 from container olong-oracle-lab
+
+SELECT COUNT(*) FROM olong_app.products
+                               *
+ERROR at line 1:
+ORA-00942: table or view "OLONG_APP"."PRODUCTS" does not exist
+Help: https://docs.oracle.com/error-help/db/ora-00942/
+
+

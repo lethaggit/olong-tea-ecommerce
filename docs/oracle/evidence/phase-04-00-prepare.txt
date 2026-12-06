@@ -1,0 +1,162 @@
+Captured 2026-11-20T21:36:47.6214618+07:00 from container olong-oracle-lab
+
+
+Table created.
+
+
+1 row created.
+
+
+Commit complete.
+
+
+Session altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+USERNAME
+--------------------------------------------------------------------------------
+DEFAULT_TABLESPACE
+------------------------------
+OLONG_APP
+OLONG_DATA
+
+
+
+TABLESPACE_NAME
+------------------------------
+FILE_NAME
+--------------------------------------------------------------------------------
+AUT
+---
+OLONG_DATA
+/opt/oracle/oradata/FREE/FREEPDB1/olong_data01.dbf
+YES
+
+
+
+PL/SQL procedure successfully completed.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+5 rows created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+5 rows created.
+
+
+6 rows created.
+
+
+8 rows created.
+
+
+Commit complete.
+
+
+SCHEMA_USER
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+PDB
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+OLONG_APP
+FREEPDB1
+
+
+
+TABLE_NAME		 TABLESPACE_NAME
+------------------------ ----------------
+CUSTOMERS		 OLONG_DATA
+ORDERS			 OLONG_DATA
+ORDER_ITEMS		 OLONG_DATA
+PRODUCTS		 OLONG_DATA
+PRODUCT_CATEGORIES	 OLONG_DATA
+
+
+TABLE_NAME		 CONSTRAINT_NAME		C STATUS
+------------------------ ------------------------------ - --------
+CUSTOMERS		 CK_CUSTOMERS_PHONE		C ENABLED
+CUSTOMERS		 PK_CUSTOMERS			P ENABLED
+CUSTOMERS		 UQ_CUSTOMERS_PHONE		U ENABLED
+ORDERS			 CK_ORDERS_COMPLETED		C ENABLED
+ORDERS			 CK_ORDERS_PHONE		C ENABLED
+ORDERS			 CK_ORDERS_STATUS		C ENABLED
+ORDERS			 PK_ORDERS			P ENABLED
+ORDERS			 FK_ORDERS_CUSTOMER		R ENABLED
+ORDERS			 UQ_ORDERS_CODE 		U ENABLED
+ORDER_ITEMS		 CK_ORDER_ITEMS_PRICE		C ENABLED
+ORDER_ITEMS		 CK_ORDER_ITEMS_QTY		C ENABLED
+ORDER_ITEMS		 PK_ORDER_ITEMS 		P ENABLED
+ORDER_ITEMS		 FK_ITEMS_ORDER 		R ENABLED
+ORDER_ITEMS		 FK_ITEMS_PRODUCT		R ENABLED
+ORDER_ITEMS		 UQ_ORDER_ITEMS_ORDER_PRODUCT	U ENABLED
+PRODUCTS		 CK_PRODUCTS_ACTIVE		C ENABLED
+PRODUCTS		 CK_PRODUCTS_PRICE		C ENABLED
+PRODUCTS		 CK_PRODUCTS_STOCK		C ENABLED
+PRODUCTS		 CK_PRODUCTS_WEIGHT		C ENABLED
+PRODUCTS		 PK_PRODUCTS			P ENABLED
+PRODUCTS		 FK_PRODUCTS_CATEGORY		R ENABLED
+PRODUCTS		 UQ_PRODUCTS_SKU		U ENABLED
+PRODUCTS		 UQ_PRODUCTS_SLUG		U ENABLED
+PRODUCT_CATEGORIES	 PK_PRODUCT_CATEGORIES		P ENABLED
+PRODUCT_CATEGORIES	 UQ_PRODUCT_CATEGORIES_SLUG	U ENABLED
+
+25 rows selected.
+
+
+TABLE_NAME		 RECORD_COUNT
+------------------------ ------------
+PRODUCT_CATEGORIES		    5
+PRODUCTS			    7
+CUSTOMERS			    5
+ORDERS				    6
+ORDER_ITEMS			    8
+
+
+PL/SQL procedure successfully completed.
+

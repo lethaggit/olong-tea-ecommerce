@@ -1,0 +1,36 @@
+Captured 2026-11-20T21:37:55.1528744+07:00 from container olong-oracle-lab
+
+
+Recovery Manager: Release 23.26.3.0.0 - Production on Fri Nov 20 14:37:49 2026
+Version 23.26.3.0.0
+
+Copyright (c) 1982, 2026, Oracle and/or its affiliates.  All rights reserved.
+
+connected to target database: FREE (DBID=1509902213)
+
+RMAN> RESTORE DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf';
+2> RECOVER DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf';
+3> EXIT;
+Starting restore at 20-NOV-26
+using target database control file instead of recovery catalog
+allocated channel: ORA_DISK_1
+channel ORA_DISK_1: SID=59 device type=DISK
+
+channel ORA_DISK_1: starting datafile backup set restore
+channel ORA_DISK_1: specifying datafile(s) to restore from backup set
+channel ORA_DISK_1: restoring datafile 00018 to /opt/oracle/oradata/olong_recovery01.dbf
+channel ORA_DISK_1: reading from backup piece /opt/oracle/oradata/olong-lab-backup/datafile_01opmnpo_1_1_1.bkp
+channel ORA_DISK_1: piece handle=/opt/oracle/oradata/olong-lab-backup/datafile_01opmnpo_1_1_1.bkp tag=OLONG_RECOVERY_DEMO
+channel ORA_DISK_1: restored backup piece 1
+channel ORA_DISK_1: restore complete, elapsed time: 00:00:01
+Finished restore at 20-NOV-26
+
+Starting recover at 20-NOV-26
+using channel ORA_DISK_1
+
+starting media recovery
+media recovery complete, elapsed time: 00:00:00
+
+Finished recover at 20-NOV-26
+
+Recovery Manager complete.

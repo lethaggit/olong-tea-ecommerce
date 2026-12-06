@@ -2,55 +2,13 @@
 
 Hệ thống quản trị nội dung (CMS) xây dựng trên nền tảng Laravel 10 với các tính năng: Quản lý bài viết, chuyên mục, banner, tìm kiếm toàn cầu, phân quyền người dùng và quản lý hồ sơ cá nhân.
 
-## 1. Hướng dẫn cài đặt khi mới kéo từ Git
+## 1. Cài đặt và chạy với Oracle
 
-Để chạy project trên môi trường local, hãy thực hiện các bước sau:
+Oracle là cơ sở dữ liệu mặc định cho phần quản trị và dữ liệu bán trà. Xem [hướng dẫn dựng Oracle và kết nối Laravel](docs/oracle/phase-02-setup.md) để tạo schema, nhập dữ liệu mẫu và khởi tạo admin. [Thiết kế giai đoạn 1](docs/oracle/phase-01-design.md) mô tả mô hình dữ liệu và luồng đặt hàng.
 
-### Bước 1: Cài đặt dependencies
-Mở terminal tại thư mục gốc của project và chạy:
-```bash
-composer install
-```
+Bộ [truy vấn SQL giai đoạn 3](docs/oracle/phase-03-queries.md) kèm kết quả chạy và [thực hành quản trị giai đoạn 4](docs/oracle/phase-04-admin-lab.md) cung cấp script demo, log và ảnh phục vụ báo cáo môn Oracle.
 
-### Bước 2: Cấu hình môi trường
-Sao chép file `.env.example` thành `.env`:
-```bash
-cp .env.example .env
-```
-Sau đó, chạy lệnh generate app key:
-```bash
-php artisan key:generate
-```
-
-### Bước 3: Cấu hình Database
-Mở file `.env` và cập nhật thông tin kết nối database của bạn:
-```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=admin_base
-DB_USERNAME=root
-DB_PASSWORD=
-```
-
-### Bước 4: Chạy Migration và Seeder
-Lệnh này sẽ tạo cấu trúc bảng và khởi tạo dữ liệu mẫu (vai trò, quyền, tài khoản admin):
-```bash
-php artisan migrate --seed
-```
-
-### Bước 5: Tạo liên kết Storage
-Để hiển thị được ảnh (avatar, banners, articles), bạn cần tạo symlink:
-```bash
-php artisan storage:link
-```
-
-### Bước 6: Chạy server
-```bash
-php artisan serve
-```
-Truy cập: `http://localhost:8000/admin`
-Tài khoản mặc định: `admin@example.com` / `password123`
+[Website giai đoạn 5](docs/oracle/phase-05-website.md) có trang bán trà, giỏ hàng, đặt hàng và quản lý sản phẩm, đơn hàng. Truy cập cửa hàng tại `http://127.0.0.1:8092/` khi Laravel đang chạy.
 
 ---
 

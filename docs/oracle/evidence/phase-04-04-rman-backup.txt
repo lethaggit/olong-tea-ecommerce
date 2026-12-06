@@ -1,0 +1,48 @@
+Captured 2026-11-20T21:37:47.7857381+07:00 from container olong-oracle-lab
+
+
+Recovery Manager: Release 23.26.3.0.0 - Production on Fri Nov 20 14:37:37 2026
+Version 23.26.3.0.0
+
+Copyright (c) 1982, 2026, Oracle and/or its affiliates.  All rights reserved.
+
+connected to target database: FREE (DBID=1509902213)
+
+RMAN> BACKUP AS BACKUPSET DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf'
+2> FORMAT '/opt/oracle/oradata/olong-lab-backup/datafile_%U.bkp'
+3> TAG 'OLONG_RECOVERY_DEMO';
+4> LIST BACKUP OF DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf';
+5> EXIT;
+Starting backup at 20-NOV-26
+using target database control file instead of recovery catalog
+allocated channel: ORA_DISK_1
+channel ORA_DISK_1: SID=212 device type=DISK
+channel ORA_DISK_1: starting full datafile backup set
+channel ORA_DISK_1: specifying datafile(s) in backup set
+input datafile file number=00018 name=/opt/oracle/oradata/olong_recovery01.dbf
+channel ORA_DISK_1: starting piece 1 at 20-NOV-26
+channel ORA_DISK_1: finished piece 1 at 20-NOV-26
+piece handle=/opt/oracle/oradata/olong-lab-backup/datafile_01opmnpo_1_1_1.bkp tag=OLONG_RECOVERY_DEMO comment=NONE
+channel ORA_DISK_1: backup set complete, elapsed time: 00:00:01
+Finished backup at 20-NOV-26
+
+Starting Control File and SPFILE Autobackup at 20-NOV-26
+piece handle=/opt/oracle/product/26ai/dbhomeFree/dbs/c-1509902213-20261120-00 comment=NONE
+Finished Control File and SPFILE Autobackup at 20-NOV-26
+
+
+List of Backup Sets
+===================
+
+
+BS Key  Type LV Size       Device Type Elapsed Time Completion Time
+------- ---- -- ---------- ----------- ------------ ---------------
+1       Full    6.17M      DISK        00:00:00     20-NOV-26      
+        BP Key: 1   Status: AVAILABLE  Compressed: NO  Tag: OLONG_RECOVERY_DEMO
+        Piece Name: /opt/oracle/oradata/olong-lab-backup/datafile_01opmnpo_1_1_1.bkp
+  List of Datafiles in backup set 1
+  File LV Type Ckp SCN    Ckp Time  Abs Fuz SCN Sparse Name
+  ---- -- ---- ---------- --------- ----------- ------ ----
+  18      Full 3114876    20-NOV-26              NO    /opt/oracle/oradata/olong_recovery01.dbf
+
+Recovery Manager complete.

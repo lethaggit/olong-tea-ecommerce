@@ -1,0 +1,33 @@
+Captured 2026-11-20T21:37:10.6840355+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Tablespace created.
+
+
+Database altered.
+
+
+Database altered.
+
+
+TABLESPACE_NAME                MB AUT
+---------------------- ---------- ---
+OLONG_DEMO                     24 NO
+
+
+Database altered.
+
+
+Tablespace altered.
+
+
+TABLESPACE_NAME        STATUS
+---------------------- ---------
+OLONG_DEMO             OFFLINE
+

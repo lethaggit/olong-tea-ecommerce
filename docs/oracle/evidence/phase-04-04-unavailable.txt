@@ -1,0 +1,12 @@
+Captured 2026-11-20T21:37:48.9400409+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+EXPECTED ORA-00376: practice datafile is unavailable before restore.
+
+PL/SQL procedure successfully completed.
+

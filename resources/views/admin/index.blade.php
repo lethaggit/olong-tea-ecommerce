@@ -6,7 +6,7 @@
             {{-- <h6 class="op-7 mb-2">Free Bootstrap 5 Admin Dashboard</h6> --}}
         </div>
         <div class="ms-md-auto py-2 py-md-0">
-            <a href="#" class="btn btn-label-info btn-round me-2">Manage</a>
+            <a href="{{ route('admin.orders.index') }}" class="btn btn-label-info btn-round me-2">Xem đơn hàng</a>
             {{-- <a href="{{ route('personal.create') }}" class="btn btn-primary btn-round">Thêm nhân viên</a> --}}
         </div>
     </div>

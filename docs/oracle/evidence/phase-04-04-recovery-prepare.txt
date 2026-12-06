@@ -1,0 +1,56 @@
+Captured 2026-11-20T21:37:36.7916234+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+Database closed.
+Database dismounted.
+ORACLE instance shut down.
+ORACLE instance started.
+
+Total System Global Area 1603398928 bytes
+Fixed Size                  5033232 bytes
+Variable Size             419430400 bytes
+Database Buffers         1174405120 bytes
+Redo Buffers                4530176 bytes
+Database mounted.
+
+Database altered.
+
+
+Database altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+Pluggable database altered.
+
+
+NAME               LOG_MODE     OPEN_MODE
+------------------ ------------ --------------------
+FREE               ARCHIVELOG   READ WRITE
+
+
+Session altered.
+
+
+Tablespace created.
+
+
+User altered.
+
+
+Table created.
+
+
+1 row created.
+
+
+Commit complete.
+
+
+   FILE_ID TABLESPACE_NAME        FILE_NAME
+---------- ---------------------- -----------------------------------------------------------------
+        18 OLONG_RECOVERY         /opt/oracle/oradata/olong_recovery01.dbf
+

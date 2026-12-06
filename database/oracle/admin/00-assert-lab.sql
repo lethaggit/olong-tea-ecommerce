@@ -1,0 +1,29 @@
+-- Called from CDB$ROOT before every disruptive lab script.
+WHENEVER SQLERROR EXIT SQL.SQLCODE ROLLBACK
+WHENEVER OSERROR EXIT FAILURE ROLLBACK
+SET LINESIZE 170
+SET PAGESIZE 80
+SET TAB OFF
+SET TRIMSPOOL ON
+SET SERVEROUTPUT ON
+COLUMN name FORMAT A18
+COLUMN instance_name FORMAT A16
+COLUMN username FORMAT A20
+COLUMN grantee FORMAT A20
+COLUMN granted_role FORMAT A24
+COLUMN role FORMAT A24
+COLUMN owner FORMAT A14
+COLUMN table_name FORMAT A24
+COLUMN tablespace_name FORMAT A22
+COLUMN note FORMAT A76
+DECLARE
+    marker_count NUMBER;
+BEGIN
+    SELECT COUNT(*) INTO marker_count
+    FROM sys.olong_lab_marker
+    WHERE purpose = 'OLONG_COURSE_LAB';
+    IF marker_count <> 1 OR SYS_CONTEXT('USERENV', 'CON_NAME') <> 'CDB$ROOT' THEN
+        RAISE_APPLICATION_ERROR(-20100, 'This script requires the isolated Olong course lab.');
+    END IF;
+END;
+/

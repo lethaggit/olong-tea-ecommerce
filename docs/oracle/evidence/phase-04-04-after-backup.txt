@@ -1,0 +1,32 @@
+Captured 2026-11-20T21:37:48.2507033+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+1 row created.
+
+
+Commit complete.
+
+
+        ID NOTE
+---------- ----------------------------------------------------------------------------
+         1 Row committed BEFORE RMAN backup
+         2 Row committed AFTER RMAN backup; requires redo recovery
+
+
+Session altered.
+
+
+System altered.
+
+
+Session altered.
+
+
+Database altered.
+

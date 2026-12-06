@@ -1,0 +1,33 @@
+Captured 2026-11-20T21:37:12.9258506+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Database altered.
+
+
+Tablespace altered.
+
+
+TABLESPACE_NAME        FILE_NAME                                                                              MB AUT
+---------------------- ------------------------------------------------------------------------------ ---------- ---
+OLONG_DEMO             /opt/oracle/oradata/olong-lab-moved/olong_demo01.dbf                                   24 YES
+
+
+TABLESPACE_NAME        STATUS    CONTENTS
+---------------------- --------- ---------------------
+OLONG_DATA             ONLINE    PERMANENT
+OLONG_DEMO             ONLINE    PERMANENT
+
+
+Tablespace dropped.
+
+
+DROPPED_TABLESPACE_REMAINING
+----------------------------
+                           0
+

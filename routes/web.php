@@ -17,6 +17,11 @@ use App\Http\Controllers\ProductController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\UploadController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Store\CatalogController;
+use App\Http\Controllers\Store\CartController as StoreCartController;
+use App\Http\Controllers\Store\CheckoutController;
+use App\Http\Controllers\Admin\ProductController as AdminProductController;
+use App\Http\Controllers\Admin\OrderController as AdminOrderController;
 use Maatwebsite\Excel\Facades\Excel;
 /*
 |--------------------------------------------------------------------------
@@ -28,14 +33,25 @@ use Maatwebsite\Excel\Facades\Excel;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
+Route::get('/', [CatalogController::class, 'index'])->name('home');
+Route::get('/san-pham/{product:slug}', [CatalogController::class, 'show'])->name('products.show');
+Route::get('/gio-hang', [StoreCartController::class, 'index'])->name('cart.index');
+Route::post('/gio-hang/{product}', [StoreCartController::class, 'store'])->name('cart.store')->block();
+Route::patch('/gio-hang/{product}', [StoreCartController::class, 'update'])->name('cart.update')->block();
+Route::delete('/gio-hang/{product}', [StoreCartController::class, 'destroy'])->name('cart.destroy')->block();
+Route::get('/thanh-toan', [CheckoutController::class, 'index'])->name('checkout.index')->block();
+Route::post('/thanh-toan', [CheckoutController::class, 'store'])->name('checkout.store')->block();
+Route::get('/dat-hang/{order:order_code}', [CheckoutController::class, 'success'])->name('checkout.success');
+
 Route::middleware(['auth', 'admin'])->group(function () {
-    Route::get('/', [AppSettingController::class, 'openApp'])->name('admin');
     Route::get('/admin', [AppSettingController::class, 'openApp'])->name('admin');
 
     Route::get('/logout', [LoginController::class, 'logout'])->name('logout');
     Route::prefix('admin')->name('admin.')->group(function () {
         // Admin only
         Route::middleware(['role:admin'])->group(function () {
+            Route::resource('products', AdminProductController::class)->except('show');
+            Route::resource('orders', AdminOrderController::class)->only(['index', 'show', 'update']);
             Route::resource('users', UserController::class);
             Route::get('app-setting', [AppSettingController::class, 'index'])->name('app-setting.index');
             Route::put('app-setting', [AppSettingController::class, 'update'])->name('app-setting.store');

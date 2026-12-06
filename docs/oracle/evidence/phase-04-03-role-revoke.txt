@@ -1,0 +1,11 @@
+Captured 2026-11-20T21:37:20.5263095+07:00 from container olong-oracle-lab
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Revoke succeeded.
+

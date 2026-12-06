@@ -1,0 +1,5 @@
+BACKUP AS BACKUPSET DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf'
+FORMAT '/opt/oracle/oradata/olong-lab-backup/datafile_%U.bkp'
+TAG 'OLONG_RECOVERY_DEMO';
+LIST BACKUP OF DATAFILE '/opt/oracle/oradata/olong_recovery01.dbf';
+EXIT;

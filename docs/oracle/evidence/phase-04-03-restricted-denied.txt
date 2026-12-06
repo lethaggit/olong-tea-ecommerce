@@ -1,0 +1,7 @@
+Captured 2026-11-20T21:37:17.8598323+07:00 from container olong-oracle-lab
+
+ERROR:
+ORA-01035: Login denied. Database is in RESTRICTED mode.
+Help: https://docs.oracle.com/error-help/db/ora-01035/
+
+

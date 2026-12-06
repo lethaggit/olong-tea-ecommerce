@@ -1,0 +1,4 @@
+Captured 2026-11-20T21:37:48.6470039+07:00 from container olong-oracle-lab
+
+Moved the lab datafile to /opt/oracle/oradata/olong-lab-backup/olong_recovery01_59ac30f1f4c047f78974975dd7302764.missing
+test ! -f /opt/oracle/oradata/olong_recovery01.dbf: PASSED
