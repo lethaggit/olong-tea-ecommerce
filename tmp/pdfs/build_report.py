@@ -137,9 +137,14 @@ p('KHOA CÔNG NGHỆ THÔNG TIN','center')
 story.append(Spacer(1,20*mm)); p('BÁO CÁO BÀI TẬP LỚN','cover'); p('MÔN HỌC: CÔNG NGHỆ ORACLE','center')
 story.append(Spacer(1,12*mm)); p('ĐỀ SỐ 24','cover')
 p('XÂY DỰNG CƠ SỞ DỮ LIỆU HỆ THỐNG WEBSITE GIỚI THIỆU VÀ BÁN CÁC SẢN PHẨM TRÀ THƯƠNG HIỆU OLONG','cover')
-story.append(Spacer(1,15*mm)); p('Giảng viên hướng dẫn: ............................................................')
-p('Lớp: ......................................  Nhóm: ......................................')
-table(['STT','Họ và tên sinh viên','Mã sinh viên'],[[str(i),'.....................................','........................'] for i in range(1,6)],[1,4,3])
+story.append(Spacer(1,15*mm)); p('Giảng viên hướng dẫn: Nguyễn Việt Hưng')
+p('Lớp: CNTT2  Nhóm: ......................................')
+table(['STT','Họ và tên sinh viên','Mã sinh viên'],[
+    ['1','Nguyễn Bá Thịnh','V526103'],
+    ['2','Nguyễn Công Thưởng','V526104'],
+    ['3','Phùng Thái Sơn','V526085'],
+    ['4','Lê Đình Thắng','V526102'],
+],[1,4,3])
 story.append(Spacer(1,8*mm)); p('Năm học 2025 - 2026','center'); p('Bản tổng hợp kỹ thuật ngày 21/11/2026','center')
 story.append(PageBreak())
 p('MỤC LỤC','cover')
@@ -377,8 +382,9 @@ p('Trình duyệt gửi yêu cầu đến Laravel. Controller xác thực đầu
 table(['Thành phần','Vai trò'],[('Store/CatalogController','Danh sách, lọc và chi tiết sản phẩm đang mở bán.'),('ShoppingCart','Giỏ hàng trong session; cập nhật số lượng và báo giá.'),('Store/CheckoutController','Kiểm tra thông tin giao hàng và gọi dịch vụ đặt đơn.'),('OrderService','Giao dịch đặt hàng, khóa tồn và chuyển trạng thái.'),('Admin/ProductController','CRUD, tải ảnh, ngừng bán, kiểm tra tồn thay đổi.'),('Admin/OrderController','Danh sách, chi tiết và xử lý đơn sau đăng nhập.')],[5,7])
 h('6.2. Các trang cửa hàng')
 table(['Đường dẫn','Nội dung'],[('/','Danh sách trà, tìm kiếm và lọc danh mục.'),('/san-pham/{slug}','Chi tiết, khối lượng, giá và chọn số lượng.'),('/gio-hang','Sửa/xóa dòng và kiểm tra tổng tiền.'),('/thanh-toan','Tên, điện thoại, địa chỉ và xác nhận COD.'),('/dat-hang/{code}','Kết quả của đơn thuộc phiên mua hiện tại.')],[4,8])
-figure(Path('docs/oracle/evidence/phase-05/storefront.jpg'),'Trang cửa hàng Laravel đọc danh mục và sản phẩm từ Oracle.',maxheight=142*mm)
-figure(Path('docs/oracle/evidence/phase-05/cart.jpg'),'Giỏ hàng với hai loại trà trước khi đặt.',maxheight=143*mm)
+figure(TMP/'new-storefront.png','Trang chủ cửa hàng với giao diện người dùng mới cập nhật ngày 11/12/2026.',maxheight=142*mm)
+figure(TMP/'new-product.png','Trang chi tiết sản phẩm trong giao diện mới, hiển thị giá, tồn và nút thêm vào giỏ.',maxheight=151*mm)
+figure(TMP/'new-cart.png','Trang giỏ hàng trong giao diện mới.',maxheight=145*mm)
 h('6.3. Giao dịch đặt hàng và kiểm soát tồn')
 p('OrderService::place đặt việc tìm/tạo khách, tạo đầu đơn, tạo các dòng hàng và giảm tồn trong DB::transaction. Sản phẩm được xử lý theo id tăng dần và khóa bằng lockForUpdate. Mỗi dòng được kiểm tra còn mở bán, số lượng hợp lệ, đủ tồn và giá khớp báo giá server trước khi ghi.')
 code('''return DB::transaction(function () use ($code, $quote, $contact) {
@@ -401,7 +407,7 @@ figure(Path('docs/oracle/evidence/phase-05/admin-order.jpg'),'Admin xem đơn 33
 h('6.5. Lượt đặt hàng thực tế và đối chiếu Oracle')
 p('Lượt demo trên trình duyệt tạo đơn OL-01M7WQK124YHXRT6QMZ4C6DYQE, mã nội bộ 1008, lúc 22:01:01 ngày 20/11/2026 theo giờ Việt Nam. Thông tin khách và địa chỉ là dữ liệu thử. Admin đã chuyển đơn sang CONFIRMED.')
 table(['Sản phẩm','SL','Đơn giá','Thành tiền','Tồn trước/sau'],[('Olong rang 100 g','2','120.000','240.000','25 / 23'),('Olong hoa lài 60 g','1','98.000','98.000','20 / 19'),('Tổng','3','','338.000','')],[4,1,2,2,2])
-figure(Path('docs/oracle/evidence/phase-05/order-success.jpg'),'Biên nhận sau khi giao dịch Oracle thành công.',maxheight=161*mm,crop=(250,140,1100,770))
+figure(TMP/'new-mobile.png','Giao diện cửa hàng mới ở kích thước mobile.',maxheight=170*mm)
 p('Script 05-verify-web-order.sql đọc đầu đơn, chi tiết, tổng số lượng và tồn sau mua. SQL*Plus đã đối chiếu được 1 đầu đơn, 2 dòng hàng, tổng số lượng 3 và tổng tiền 338.000 đồng. Mức tồn 23 và 19 khớp với lượt giảm tồn của hai loại trà.')
 code('''SELECT o.order_code, o.status, COUNT(*) AS item_rows,
        SUM(i.quantity) AS total_quantity,

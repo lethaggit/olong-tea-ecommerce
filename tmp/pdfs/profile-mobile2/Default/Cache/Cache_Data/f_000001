@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Khám phá bộ sưu tập trà Olong. Chọn trà, đặt hàng và thanh toán khi nhận hàng.">
+    <title>Trà Olong | Chọn trà cho mỗi ngày</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="http://127.0.0.1:8092/assets/css/store.css?v=1796998511">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <a class="skip-link" href="#content">Đến nội dung</a>
+
+            
+        <header class="sf-header" id="sf-header">
+            
+            <div class="sf-header-bar">
+                <div class="sf-container sf-header-inner">
+                    
+                    <div class="sf-header-left">
+                        <button
+                            type="button"
+                            id="sf-menu-toggle"
+                            class="sf-btn sf-btn-ghost sf-btn-icon-lg sf-menu-toggle"
+                            aria-label="Mở menu điều hướng"
+                            aria-expanded="false"
+                            aria-controls="sf-menu-sheet"
+                        >
+                            <span class="sf-hamburger" aria-hidden="true">
+                                <span class="sf-bar-top"></span>
+                                <span class="sf-bar-mid"></span>
+                                <span class="sf-bar-bot"></span>
+                            </span>
+                        </button>
+                    </div>
+
+                    
+                    <div class="sf-header-center">
+                        <a class="sf-brand" href="http://127.0.0.1:8092" aria-label="OLONG, trang chủ">
+                            <svg class="sf-brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                            </svg>
+                            <span>OLONG</span>
+                        </a>
+                    </div>
+
+                    
+                    <div class="sf-header-right">
+                        <nav class="sf-header-links" aria-label="Điều hướng nhanh">
+                            <a class="sf-header-link is-active" href="http://127.0.0.1:8092#bo-suu-tap">Bộ sưu tập</a>
+                                                            <a class="sf-header-link " href="http://127.0.0.1:8092?category=olong-xanh#bo-suu-tap">Olong xanh</a>
+                                                            <a class="sf-header-link " href="http://127.0.0.1:8092?category=olong-rang#bo-suu-tap">Olong rang</a>
+                                                    </nav>
+
+                        <button
+                            type="button"
+                            id="sf-search-open"
+                            class="sf-btn sf-btn-ghost sf-btn-icon-lg"
+                            aria-label="Mở tìm kiếm"
+                            aria-expanded="false"
+                            aria-controls="sf-search-overlay"
+                        >
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="m21 21-4.3-4.3"/>
+                            </svg>
+                        </button>
+
+                        <a
+                            href="http://127.0.0.1:8092/admin"
+                            class="sf-btn sf-btn-ghost sf-btn-icon-lg sf-header-account"
+                            aria-label="Quản trị cửa hàng"
+                            title="Quản trị cửa hàng"
+                        >
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </a>
+
+                        <a
+                            id="sf-cart-trigger"
+                            href="http://127.0.0.1:8092/gio-hang"
+                            data-cart-drawer="true"
+                            class="sf-btn sf-btn-ghost sf-btn-icon-lg sf-cart-trigger"
+                            aria-label="Giỏ hàng (0 sản phẩm)"
+                        >
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                <path d="M3 6h18"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                                                    </a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="sf-search-overlay" id="sf-search-overlay" aria-hidden="true">
+                <div class="sf-container sf-search-overlay-inner">
+                    <form class="sf-search-group" method="GET" action="http://127.0.0.1:8092#bo-suu-tap" role="search">
+                                                <svg class="sf-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.3-4.3"/>
+                        </svg>
+                        <label class="sr-only" for="sf-header-search-input">Tìm kiếm trà Olong</label>
+                        <input
+                            id="sf-header-search-input"
+                            name="q"
+                            type="search"
+                            value=""
+                            maxlength="100"
+                            placeholder="Tìm kiếm trà Olong..."
+                            autocomplete="off"
+                        >
+                        <button type="submit" class="sf-btn sf-btn-primary sf-search-submit-inline">Tìm</button>
+                    </form>
+                    <button
+                        type="button"
+                        id="sf-search-close"
+                        class="sf-btn sf-btn-ghost sf-btn-icon-lg"
+                        aria-label="Đóng tìm kiếm"
+                    >
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 6 6 18"/>
+                            <path d="m6 6 12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="sf-search-backdrop" id="sf-search-backdrop" role="presentation"></div>
+
+        
+        <div class="sf-sheet-backdrop" data-sheet-backdrop="menu" role="presentation"></div>
+        <aside class="sf-sheet sf-sheet-left" id="sf-menu-sheet" role="dialog" aria-modal="true" aria-label="Menu điều hướng" aria-hidden="true">
+            <div class="sf-sheet-header">
+                <h2 class="sf-sheet-title">Menu</h2>
+                <button type="button" class="sf-btn sf-btn-ghost sf-btn-icon-sm" data-sheet-close="menu" aria-label="Đóng menu">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 6 6 18"/>
+                        <path d="m6 6 12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="sf-sheet-body">
+                <nav class="sf-drawer-nav" aria-label="Điều hướng danh mục">
+                    <a class="sf-drawer-link is-active" href="http://127.0.0.1:8092">
+                        <span>Trang chủ</span>
+                    </a>
+                    <a class="sf-drawer-link is-active" href="http://127.0.0.1:8092#bo-suu-tap">
+                        <span>Tất cả sản phẩm</span>
+                    </a>
+
+                                            <div class="sf-drawer-section-label">Danh mục trà</div>
+                                                    <a
+                                class="sf-drawer-link "
+                                href="http://127.0.0.1:8092?category=olong-xanh#bo-suu-tap"
+                            >
+                                <span>Olong xanh</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#9ca3af" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                                                    <a
+                                class="sf-drawer-link "
+                                href="http://127.0.0.1:8092?category=olong-rang#bo-suu-tap"
+                            >
+                                <span>Olong rang</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#9ca3af" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                                                    <a
+                                class="sf-drawer-link "
+                                href="http://127.0.0.1:8092?category=olong-dam#bo-suu-tap"
+                            >
+                                <span>Olong đậm</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#9ca3af" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                                                    <a
+                                class="sf-drawer-link "
+                                href="http://127.0.0.1:8092?category=olong-uop-huong#bo-suu-tap"
+                            >
+                                <span>Olong ướp hương</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#9ca3af" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                                                    <a
+                                class="sf-drawer-link "
+                                href="http://127.0.0.1:8092?category=bo-tra-qua-tang#bo-suu-tap"
+                            >
+                                <span>Bộ trà quà tặng</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#9ca3af" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                                            
+                    <div class="sf-drawer-divider"></div>
+
+                    <a class="sf-drawer-link " href="http://127.0.0.1:8092/gio-hang">
+                        <span>Giỏ hàng</span>
+                                            </a>
+                    <a class="sf-drawer-link" href="http://127.0.0.1:8092/admin">
+                        <span>Quản trị cửa hàng</span>
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        
+                    <div class="sf-sheet-backdrop" data-sheet-backdrop="cart" role="presentation"></div>
+            <aside class="sf-sheet sf-sheet-right" id="sf-cart-sheet" role="dialog" aria-modal="true" aria-label="Giỏ hàng" aria-hidden="true">
+                <div class="sf-sheet-header">
+                    <h2 class="sf-sheet-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#4b5563" aria-hidden="true">
+                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                            <path d="M3 6h18"/>
+                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                        </svg>
+                        <span>Giỏ hàng</span>
+                                            </h2>
+                    <button type="button" class="sf-btn sf-btn-ghost sf-btn-icon-sm" data-sheet-close="cart" aria-label="Đóng giỏ hàng">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 6 6 18"/>
+                            <path d="m6 6 12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="sf-sheet-body">
+                                            <div class="sf-drawer-empty">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                <path d="M3 6h18"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                            <p>Giỏ hàng của bạn đang trống</p>
+                            <a href="http://127.0.0.1:8092#bo-suu-tap" class="sf-btn sf-btn-link" data-sheet-close="cart">Tiếp tục mua sắm &rarr;</a>
+                        </div>
+                                    </div>
+
+                            </aside>
+        
+        <main id="content" class="sf-main">
+            
+                        
+        <section class="sf-hero">
+            <div class="sf-container sf-hero-inner">
+                <div>
+                    <span class="sf-hero-eyebrow">Bộ sưu tập trà Olong</span>
+                    <h1 class="sf-hero-title">Một chén trà,<br>một khoảng an yên.</h1>
+                    <p class="sf-hero-desc">
+                        Khám phá bộ sưu tập trà Olong tuyển chọn với hương thơm thanh tao, hậu vị ngọt dịu cho những phút giây thư thái mỗi ngày.
+                    </p>
+                    <div class="sf-hero-actions">
+                        <a class="sf-btn sf-btn-primary sf-btn-lg" href="#bo-suu-tap">
+                            Chọn trà ngay
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a class="sf-btn sf-btn-outline sf-btn-lg" href="http://127.0.0.1:8092/gio-hang">
+                            Xem giỏ hàng
+                        </a>
+                    </div>
+                </div>
+                <div class="sf-hero-media">
+                    <img
+                        src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                        alt="Bộ trà Olong minh họa với chén trà và lá trà"
+                        width="1536"
+                        height="1024"
+                        fetchpriority="high"
+                    >
+                </div>
+            </div>
+        </section>
+    
+    
+    <section class="sf-container sf-collection" id="bo-suu-tap">
+        <div class="sf-section-header">
+            <h2 class="sf-section-title">
+                                    Bộ sưu tập trà
+                            </h2>
+            <span class="sf-product-count tabular-nums">6 sản phẩm</span>
+        </div>
+
+        
+        <div class="sf-filter-bar">
+            <nav class="sf-category-pills" aria-label="Danh mục trà">
+                <a
+                    class="sf-category-pill selected"
+                    href="http://127.0.0.1:8092#bo-suu-tap"
+                >
+                    Tất cả
+                </a>
+                                    <a
+                        class="sf-category-pill "
+                        href="http://127.0.0.1:8092?category=olong-xanh#bo-suu-tap"
+                    >
+                        Olong xanh
+                    </a>
+                                    <a
+                        class="sf-category-pill "
+                        href="http://127.0.0.1:8092?category=olong-rang#bo-suu-tap"
+                    >
+                        Olong rang
+                    </a>
+                                    <a
+                        class="sf-category-pill "
+                        href="http://127.0.0.1:8092?category=olong-dam#bo-suu-tap"
+                    >
+                        Olong đậm
+                    </a>
+                                    <a
+                        class="sf-category-pill "
+                        href="http://127.0.0.1:8092?category=olong-uop-huong#bo-suu-tap"
+                    >
+                        Olong ướp hương
+                    </a>
+                                    <a
+                        class="sf-category-pill "
+                        href="http://127.0.0.1:8092?category=bo-tra-qua-tang#bo-suu-tap"
+                    >
+                        Bộ trà quà tặng
+                    </a>
+                            </nav>
+
+            <form class="sf-catalog-search" method="GET" action="http://127.0.0.1:8092#bo-suu-tap" role="search">
+                                <div class="sf-catalog-search-input-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="m21 21-4.3-4.3"/>
+                    </svg>
+                    <label class="sr-only" for="q">Tìm tên trà</label>
+                    <input
+                        id="q"
+                        name="q"
+                        type="search"
+                        placeholder="Tìm tên trà..."
+                        value=""
+                        maxlength="100"
+                    >
+                </div>
+                <button type="submit" class="sf-btn sf-btn-outline sf-btn-sm">Tìm</button>
+            </form>
+        </div>
+
+        
+        
+        
+        <div class="sf-product-grid">
+                            <article class="sf-product-card">
+                    <a class="sf-product-media" href="http://127.0.0.1:8092/san-pham/tra-olong-xanh-100">
+                        <img
+                            src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                            alt="Ảnh minh họa bộ sưu tập trà Olong"
+                            width="600"
+                            height="600"
+                            loading="eager"
+                        >
+                                            </a>
+
+                    <div class="sf-product-body">
+                        <p class="sf-product-meta">Olong xanh · 100 g</p>
+                        <h3 class="sf-product-name">
+                            <a href="http://127.0.0.1:8092/san-pham/tra-olong-xanh-100">Trà Olong xanh 100 g</a>
+                        </h3>
+
+                        <div class="sf-product-footer">
+                            <strong class="sf-product-price tabular-nums">115.000 ₫</strong>
+
+                                                            <form action="http://127.0.0.1:8092/gio-hang/1" method="POST">
+                                    <input type="hidden" name="_token" value="V0fVzTgp36lGJkrETG8NzYK7A55TCfKc9pgmbktz" autocomplete="off">                                    <input type="hidden" name="quantity" value="1">
+                                    <button class="sf-quick-add-btn" type="submit">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                            <path d="M3 6h18"/>
+                                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                                        </svg>
+                                        <span>Thêm vào giỏ</span>
+                                    </button>
+                                </form>
+                                                    </div>
+                    </div>
+                </article>
+                            <article class="sf-product-card">
+                    <a class="sf-product-media" href="http://127.0.0.1:8092/san-pham/tra-olong-rang-100">
+                        <img
+                            src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                            alt="Ảnh minh họa bộ sưu tập trà Olong"
+                            width="600"
+                            height="600"
+                            loading="eager"
+                        >
+                                            </a>
+
+                    <div class="sf-product-body">
+                        <p class="sf-product-meta">Olong rang · 100 g</p>
+                        <h3 class="sf-product-name">
+                            <a href="http://127.0.0.1:8092/san-pham/tra-olong-rang-100">Trà Olong rang 100 g</a>
+                        </h3>
+
+                        <div class="sf-product-footer">
+                            <strong class="sf-product-price tabular-nums">120.000 ₫</strong>
+
+                                                            <form action="http://127.0.0.1:8092/gio-hang/2" method="POST">
+                                    <input type="hidden" name="_token" value="V0fVzTgp36lGJkrETG8NzYK7A55TCfKc9pgmbktz" autocomplete="off">                                    <input type="hidden" name="quantity" value="1">
+                                    <button class="sf-quick-add-btn" type="submit">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                            <path d="M3 6h18"/>
+                                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                                        </svg>
+                                        <span>Thêm vào giỏ</span>
+                                    </button>
+                                </form>
+                                                    </div>
+                    </div>
+                </article>
+                            <article class="sf-product-card">
+                    <a class="sf-product-media" href="http://127.0.0.1:8092/san-pham/tra-olong-dam-80">
+                        <img
+                            src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                            alt="Ảnh minh họa bộ sưu tập trà Olong"
+                            width="600"
+                            height="600"
+                            loading="eager"
+                        >
+                                            </a>
+
+                    <div class="sf-product-body">
+                        <p class="sf-product-meta">Olong đậm · 80 g</p>
+                        <h3 class="sf-product-name">
+                            <a href="http://127.0.0.1:8092/san-pham/tra-olong-dam-80">Trà Olong đậm 80 g</a>
+                        </h3>
+
+                        <div class="sf-product-footer">
+                            <strong class="sf-product-price tabular-nums">145.000 ₫</strong>
+
+                                                            <form action="http://127.0.0.1:8092/gio-hang/3" method="POST">
+                                    <input type="hidden" name="_token" value="V0fVzTgp36lGJkrETG8NzYK7A55TCfKc9pgmbktz" autocomplete="off">                                    <input type="hidden" name="quantity" value="1">
+                                    <button class="sf-quick-add-btn" type="submit">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                            <path d="M3 6h18"/>
+                                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                                        </svg>
+                                        <span>Thêm vào giỏ</span>
+                                    </button>
+                                </form>
+                                                    </div>
+                    </div>
+                </article>
+                            <article class="sf-product-card">
+                    <a class="sf-product-media" href="http://127.0.0.1:8092/san-pham/tra-olong-hoa-lai-60">
+                        <img
+                            src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                            alt="Ảnh minh họa bộ sưu tập trà Olong"
+                            width="600"
+                            height="600"
+                            loading="eager"
+                        >
+                                            </a>
+
+                    <div class="sf-product-body">
+                        <p class="sf-product-meta">Olong ướp hương · 60 g</p>
+                        <h3 class="sf-product-name">
+                            <a href="http://127.0.0.1:8092/san-pham/tra-olong-hoa-lai-60">Trà Olong hoa lài 60 g</a>
+                        </h3>
+
+                        <div class="sf-product-footer">
+                            <strong class="sf-product-price tabular-nums">98.000 ₫</strong>
+
+                                                            <form action="http://127.0.0.1:8092/gio-hang/4" method="POST">
+                                    <input type="hidden" name="_token" value="V0fVzTgp36lGJkrETG8NzYK7A55TCfKc9pgmbktz" autocomplete="off">                                    <input type="hidden" name="quantity" value="1">
+                                    <button class="sf-quick-add-btn" type="submit">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                            <path d="M3 6h18"/>
+                                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                                        </svg>
+                                        <span>Thêm vào giỏ</span>
+                                    </button>
+                                </form>
+                                                    </div>
+                    </div>
+                </article>
+                            <article class="sf-product-card">
+                    <a class="sf-product-media" href="http://127.0.0.1:8092/san-pham/hop-qua-olong-200">
+                        <img
+                            src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                            alt="Ảnh minh họa bộ sưu tập trà Olong"
+                            width="600"
+                            height="600"
+                            loading="lazy"
+                        >
+                                            </a>
+
+                    <div class="sf-product-body">
+                        <p class="sf-product-meta">Bộ trà quà tặng · 200 g</p>
+                        <h3 class="sf-product-name">
+                            <a href="http://127.0.0.1:8092/san-pham/hop-qua-olong-200">Hộp quà Olong 200 g</a>
+                        </h3>
+
+                        <div class="sf-product-footer">
+                            <strong class="sf-product-price tabular-nums">280.000 ₫</strong>
+
+                                                            <form action="http://127.0.0.1:8092/gio-hang/5" method="POST">
+                                    <input type="hidden" name="_token" value="V0fVzTgp36lGJkrETG8NzYK7A55TCfKc9pgmbktz" autocomplete="off">                                    <input type="hidden" name="quantity" value="1">
+                                    <button class="sf-quick-add-btn" type="submit">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                                            <path d="M3 6h18"/>
+                                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                                        </svg>
+                                        <span>Thêm vào giỏ</span>
+                                    </button>
+                                </form>
+                                                    </div>
+                    </div>
+                </article>
+                            <article class="sf-product-card">
+                    <a class="sf-product-media" href="http://127.0.0.1:8092/san-pham/tra-olong-rang-50">
+                        <img
+                            src="http://127.0.0.1:8092/assets/img/tea/collection.png"
+                            alt="Ảnh minh họa bộ sưu tập trà Olong"
+                            width="600"
+                            height="600"
+                            loading="lazy"
+                        >
+                                                    <span class="sf-badge-out">Hết hàng</span>
+                                            </a>
+
+                    <div class="sf-product-body">
+                        <p class="sf-product-meta">Olong rang · 50 g</p>
+                        <h3 class="sf-product-name">
+                            <a href="http://127.0.0.1:8092/san-pham/tra-olong-rang-50">Trà Olong rang 50 g</a>
+                        </h3>
+
+                        <div class="sf-product-footer">
+                            <strong class="sf-product-price tabular-nums">69.000 ₫</strong>
+
+                                                            <span class="sf-out-text">Tạm hết hàng</span>
+                                                    </div>
+                    </div>
+                </article>
+                    </div>
+
+            </section>
+
+            
+        <section class="sf-features-strip" aria-label="Điểm nổi bật">
+            <div class="sf-container sf-features-grid">
+                <div class="sf-feature-item">
+                    <div class="sf-feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Trà Olong tuyển chọn</h3>
+                        <p>Búp trà nguyên bản được sao ủ tỉ mỉ, giữ trọn hương thơm dịu và vị ngọt hậu tự nhiên.</p>
+                    </div>
+                </div>
+
+                <div class="sf-feature-item">
+                    <div class="sf-feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/>
+                            <path d="M12 22V12"/>
+                            <polyline points="3.29 7 12 12 20.71 7"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Miễn phí giao hàng</h3>
+                        <p>Đóng gói cẩn thận trong hộp kín khí giúp bảo toàn hương vị trà đến tận tay bạn.</p>
+                    </div>
+                </div>
+
+                <div class="sf-feature-item">
+                    <div class="sf-feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                            <path d="m9 12 2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Thanh toán khi nhận hàng</h3>
+                        <p>Đặt hàng nhanh gọn không cần tạo tài khoản, an tâm kiểm tra và thanh toán COD.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+            </main>
+
+        
+        <footer class="sf-footer">
+            <div class="sf-container sf-footer-inner">
+                <div class="sf-footer-grid">
+                    
+                    <div class="sf-footer-brand-col">
+                        <a class="sf-footer-brand" href="http://127.0.0.1:8092">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                            </svg>
+                            <span>OLONG</span>
+                        </a>
+                        <p class="sf-footer-desc">
+                            Trà Olong tuyển chọn, lưu giữ trọn vẹn hương thơm thanh tao và vị ngọt hậu cho những phút giây thảnh thơi mỗi ngày.
+                        </p>
+                        <a class="sf-footer-cta" href="http://127.0.0.1:8092#bo-suu-tap">
+                            Khám phá bộ sưu tập <span aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+
+                    
+                    <div>
+                        <h3 class="sf-footer-heading">Cửa hàng</h3>
+                        <ul class="sf-footer-list">
+                            <li><a href="http://127.0.0.1:8092#bo-suu-tap">Tất cả sản phẩm</a></li>
+                                                            <li>
+                                    <a href="http://127.0.0.1:8092?category=olong-xanh#bo-suu-tap">Olong xanh</a>
+                                </li>
+                                                            <li>
+                                    <a href="http://127.0.0.1:8092?category=olong-rang#bo-suu-tap">Olong rang</a>
+                                </li>
+                                                            <li>
+                                    <a href="http://127.0.0.1:8092?category=olong-dam#bo-suu-tap">Olong đậm</a>
+                                </li>
+                                                            <li>
+                                    <a href="http://127.0.0.1:8092?category=olong-uop-huong#bo-suu-tap">Olong ướp hương</a>
+                                </li>
+                                                            <li>
+                                    <a href="http://127.0.0.1:8092?category=bo-tra-qua-tang#bo-suu-tap">Bộ trà quà tặng</a>
+                                </li>
+                                                    </ul>
+                    </div>
+
+                    
+                    <div>
+                        <h3 class="sf-footer-heading">Mua sắm</h3>
+                        <ul class="sf-footer-list">
+                            <li><a href="http://127.0.0.1:8092/gio-hang">Giỏ hàng</a></li>
+                            <li><a href="http://127.0.0.1:8092/thanh-toan">Thanh toán</a></li>
+                            <li><a href="http://127.0.0.1:8092/admin">Quản trị cửa hàng</a></li>
+                        </ul>
+                    </div>
+
+                    
+                    <div>
+                        <h3 class="sf-footer-heading">Cam kết</h3>
+                        <ul class="sf-footer-list">
+                            <li><span>Thanh toán khi nhận hàng (COD)</span></li>
+                            <li><span>Miễn phí giao hàng toàn quốc</span></li>
+                            <li><span>Đóng gói kín khí giữ hương</span></li>
+                            <li><span>Tuyển chọn búp trà nguyên bản</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="sf-footer-bottom">
+                    <p>&copy; 2026 OLONG. Trà cho mỗi ngày.</p>
+                </div>
+            </div>
+        </footer>
+    
+    <script src="http://127.0.0.1:8092/assets/js/store.js?v=1796997943" defer></script>
+</body>
+</html>

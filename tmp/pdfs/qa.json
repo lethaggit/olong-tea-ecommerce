@@ -1,7 +1,7 @@
 [
   {
     "page": 1,
-    "chars": 798,
+    "chars": 500,
     "first": "TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI\nKHOA CÔNG NGHỆ THÔNG TIN\nBÁO CÁO BÀI TẬP LỚN\nMÔN HỌC: CÔNG NGHỆ ORACLE\nĐỀ SỐ 24\nXÂY DỰNG CƠ SỞ D",
     "bounds_issues": 0
   },
@@ -91,38 +91,38 @@
   },
   {
     "page": 16,
-    "chars": 1670,
+    "chars": 1612,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n4. BỘ TRUY VẤN SQL VÀ KẾT QUẢ\n4.1. Cách chạy và nguyên tắc tính toán\nBộ truy vấn nằm",
     "bounds_issues": 0
   },
   {
     "page": 17,
-    "chars": 1400,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSELECT o.order_code, i.product_name, i.quantity, i.unit_price,\ni.quantity * i.unit_p",
+    "chars": 1417,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nQ04. Chi tiết đơn OL-DEMO-001, giữ giá tại lúc đặt (JOIN)\nSELECT o.order_code, i.pro",
     "bounds_issues": 0
   },
   {
     "page": 18,
-    "chars": 1348,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSELECT c.id, c.full_name, c.phone\nFROM customers c\nWHERE EXISTS (\nSELECT 1 FROM orde",
+    "chars": 1319,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nQ07. Khách từng có đơn hoàn tất (EXISTS)\nSELECT c.id, c.full_name, c.phone\nFROM cust",
     "bounds_issues": 0
   },
   {
     "page": 19,
-    "chars": 1491,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nWITH completed_totals AS (\nSELECT o.id,\nTO_CHAR(FROM_TZ(o.completed_at, 'UTC') AT TI",
+    "chars": 1412,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nQ10. Doanh thu theo tháng hoàn tất tại Việt Nam (SUM, COUNT, TO_CHAR)\nWITH completed",
     "bounds_issues": 0
   },
   {
     "page": 20,
-    "chars": 1442,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nQ13. Trà đang mở bán có giá cao hơn giá trung bình đang mở bán (truy vấn lồng)\nSELEC",
+    "chars": 1455,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nKết quả: Ba sản phẩm: Olong rang 100 g bán 2 gói (220.000 đồng); Olong hoa lài 60 g\n",
     "bounds_issues": 0
   },
   {
     "page": 21,
-    "chars": 581,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nKết quả: Nguyễn An chi 318.000 đồng, hạng 1; Trần Bình chi 280.000 đồng, hạng 2.\nBa ",
+    "chars": 717,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSELECT full_name, total_spent, DENSE_RANK() OVER (ORDER BY\ntotal_spent DESC) AS spen",
     "bounds_issues": 0
   },
   {
@@ -181,84 +181,90 @@
   },
   {
     "page": 31,
-    "chars": 164,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 8. Trang cửa hàng Laravel đọc danh mục và sản phẩm từ Oracle.\nHình 9. Giỏ hàng ",
+    "chars": 222,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 8. Trang chủ cửa hàng với giao diện người dùng mới cập nhật ngày 11/12/2026.\nHì",
     "bounds_issues": 0
   },
   {
     "page": 32,
-    "chars": 1890,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n6.3. Giao dịch đặt hàng và kiểm soát tồn\nOrderService::place đặt việc tìm/tạo khách,",
+    "chars": 1059,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 10. Trang giỏ hàng trong giao diện mới.\n6.3. Giao dịch đặt hàng và kiểm soát tồ",
     "bounds_issues": 0
   },
   {
     "page": 33,
-    "chars": 513,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 10. Admin xem đơn 338.000 đồng và trạng thái đã xác nhận.\n6.5. Lượt đặt hàng th",
+    "chars": 1243,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nMã đơn duy nhất giúp một lần xác nhận gửi lại chỉ tạo một đơn. UNIQUE(order_code)\nph",
     "bounds_issues": 0
   },
   {
     "page": 34,
-    "chars": 1054,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nHình 11. Biên nhận sau khi giao dịch Oracle thành công.\nScript 05-verify-web-order.s",
+    "chars": 247,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nSản phẩm SL Đơn giá Thành tiền Tồn\ntrước/sau\nOlong rang 100 g 2 120.000 240.000 25 /",
     "bounds_issues": 0
   },
   {
     "page": 35,
-    "chars": 1098,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nNhóm kiểm thử Điều kiện được xác nhận\nĐặt hàng Rollback toàn đơn khi dòng sau thiếu ",
+    "chars": 1777,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nScript 05-verify-web-order.sql đọc đầu đơn, chi tiết, tổng số lượng và tồn sau mua.\n",
     "bounds_issues": 0
   },
   {
     "page": 36,
+    "chars": 319,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nGiao diện đã được xem ở desktop 1366 px và mobile 390 px. Ảnh sản phẩm minh họa\ndùng",
+    "bounds_issues": 0
+  },
+  {
+    "page": 37,
     "chars": 1365,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n7. DIỄN TẬP VÀ HƯỚNG DẪN TRÌNH BÀY\n7.1. Chuẩn bị trên máy mang báo cáo\n1. Khởi động ",
     "bounds_issues": 0
   },
   {
-    "page": 37,
+    "page": 38,
     "chars": 874,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n7.3. Kịch bản trình bày đề xuất\nThời lượng dự Nội dung và thao tác\nkiến\n2 phút Giới ",
     "bounds_issues": 0
   },
   {
-    "page": 38,
+    "page": 39,
     "chars": 824,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n7.4. Các tình huống cần giải thích khi vấn đáp\nCâu hỏi Giải thích\nTại sao có ORDER_I",
     "bounds_issues": 0
   },
   {
-    "page": 39,
+    "page": 40,
     "chars": 1073,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n8. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN\nĐề tài đã xây dựng mô hình gồm năm bảng nghiệp vụ, h",
     "bounds_issues": 0
   },
   {
-    "page": 40,
+    "page": 41,
     "chars": 1447,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nTÀI LIỆU THAM KHẢO\n[1] Trường Đại học Giao thông vận tải, Khoa Công nghệ thông tin. ",
     "bounds_issues": 0
   },
   {
-    "page": 41,
-    "chars": 1605,
+    "page": 42,
+    "chars": 1413,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nPHỤ LỤC A. DDL NĂM BẢNG NGHIỆP VỤ\nMã DDL dưới đây trích từ 01-create-schema.sql. Chạ",
     "bounds_issues": 0
   },
   {
-    "page": 42,
-    "chars": 1524,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nCUSTOMERS\nCREATE TABLE customers (\nid NUMBER(18,0) GENERATED BY DEFAULT ON NULL AS I",
-    "bounds_issues": 0
-  },
-  {
     "page": 43,
-    "chars": 984,
-    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nORDER_ITEMS\nCREATE TABLE order_items (\nid NUMBER(18,0) GENERATED BY DEFAULT ON NULL ",
+    "chars": 1622,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nCONSTRAINT ck_products_stock CHECK (stock_quantity >= 0),\nCONSTRAINT ck_products_act",
     "bounds_issues": 0
   },
   {
     "page": 44,
+    "chars": 1078,
+    "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\n>= ordered_at)\nOR (status <> 'COMPLETED' AND completed_at IS NULL)\n)\n) TABLESPACE ol",
+    "bounds_issues": 0
+  },
+  {
+    "page": 45,
     "chars": 1141,
     "first": "CÔNG NGHỆ ORACLE | ĐỀ SỐ 24 Website trà Olong\nPHỤ LỤC B. DANH MỤC TỆP VÀ MINH CHỨNG\nPDF có nhúng các tệp SQL, RMAN, PowerShell, dị",
     "bounds_issues": 0
